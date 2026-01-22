@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="ff0e7a60-6d94-45cd-8d6e-b01527d41f80">
+		<Name>Инструменты</Name>
+		<Code>000000001</Code>
+		<Description>Инструменты</Description>
+		<IsFolder>true</IsFolder>
+		<ChildItems>
+			<Item id="ea388a2f-519a-446f-974a-dd4546e4df2e">
+				<Name>Ножницы250мм</Name>
+				<Code>000000002</Code>
+				<Description>Ножницы250мм</Description>
+				<IsFolder>false</IsFolder>
+			</Item>
+		</ChildItems>
+	</Item>
+</PredefinedData>

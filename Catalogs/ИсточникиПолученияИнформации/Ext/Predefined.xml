@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="a18ed50a-4dcb-463e-84cb-645bcd52b06b">
+		<Name>НаружнаяРеклама</Name>
+		<Code>000000001</Code>
+		<Description>Наружная реклама</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="f16a97be-b9a2-49c9-9e56-ac98157e747d">
+		<Name>ОтЗнакомых</Name>
+		<Code>000000006</Code>
+		<Description>От знакомых</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="73f8f848-3ada-4fb5-9778-fcbbe37b770a">
+		<Name>ПоискЯндекса</Name>
+		<Code>000000002</Code>
+		<Description>Поиск яндекса</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="cb9bc63d-f34e-43f3-a414-714aaa9a6855">
+		<Name>РекламаВТелеграм</Name>
+		<Code>000000003</Code>
+		<Description>Реклама в телеграм</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="18df86a1-688b-485a-b2fb-af7980fa7efb">
+		<Name>РекламаПоРадио</Name>
+		<Code>000000005</Code>
+		<Description>Реклама по радио</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="0512ce56-0b81-4b32-b1c3-b1016b146565">
+		<Name>РекламаПоТВ</Name>
+		<Code>000000004</Code>
+		<Description>Реклама по ТВ</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>
