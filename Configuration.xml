@@ -245,8 +245,20 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>НСИИАдминистрирование</Subsystem>
+			<Subsystem>Покупки</Subsystem>
+			<Subsystem>Продажи</Subsystem>
+			<Subsystem>Персонал</Subsystem>
+			<Subsystem>Настройки</Subsystem>
+			<Subsystem>Сервис</Subsystem>
+			<CommonPicture>ИконкаСправочников</CommonPicture>
+			<SessionParameter>ТекущийПользователь</SessionParameter>
+			<Role>ПолныеПрава</Role>
+			<Role>ПолныеПраваБезПользователей</Role>
 			<FunctionalOption>ИспользоватьСклады</FunctionalOption>
 			<DefinedType>ФинансовыеДанные</DefinedType>
+			<CommandGroup>Справочники</CommandGroup>
+			<CommandGroup>Документы</CommandGroup>
 			<Constant>ИспользоватьСклады</Constant>
 			<Catalog>Номенклатура</Catalog>
 			<Catalog>Контрагенты</Catalog>
@@ -264,6 +276,7 @@
 			<Enum>Пол</Enum>
 			<Enum>ТипКонтрагента</Enum>
 			<Enum>ТипНоменклатуры</Enum>
+			<DataProcessor>ОсновыПрограммирования</DataProcessor>
 			<InformationRegister>ЦеныНоменклатурыПоставщиков</InformationRegister>
 			<AccumulationRegister>ТоварыНаСкладах</AccumulationRegister>
 			<AccumulationRegister>ЗаказыКлиентов</AccumulationRegister>

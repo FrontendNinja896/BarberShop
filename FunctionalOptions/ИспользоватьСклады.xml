@@ -16,6 +16,7 @@
 				<xr:Object>Catalog.Склады</xr:Object>
 				<xr:Object>Document.ПоступлениеТоваровИМатериалов.Attribute.Склад</xr:Object>
 				<xr:Object>Document.РеализацияТоваровИУслуг.TabularSection.Товары.Attribute.Склад</xr:Object>
+				<xr:Object>Subsystem.Настройки</xr:Object>
 			</Content>
 		</Properties>
 	</FunctionalOption>
